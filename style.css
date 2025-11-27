@@ -1,0 +1,26 @@
+table {
+    border-color: rgb(13, 194, 13);
+    border-collapse: collapse;
+    margin: auto;
+}
+th {
+    background-color: greenyellow;
+    text-align: center;
+    width: 150px;
+    padding: 10px;
+}
+h1 {
+    color: orange;
+    text-align: center;
+}
+p {
+    color: rgb(231, 11, 231);
+    text-align: center;
+}
+td {
+    text-align: center;
+    padding: 10px;
+}
+.special {
+    color: green;
+}
